@@ -1,0 +1,39 @@
+Evaluate your understanding
+
+Think about the concepts covered above and evaluate your understanding by completing this sorting puzzle
+
+- choose type of attack for these attacks:
+
+
+1. worms --------------------> malware type of attack
+2. spyware bots -------------> malware type of attack
+3. ATM's --------------------> physical access type of attack
+4. adware -------------------> malware type of attack
+5. cars ---------------------> physical access type of attack
+6. rootkits -----------------> malware type of attack
+7. default factory settings ----------------> misconfiguration or human error type of attack
+8. computers or servers --------------------> physical access type of attack
+9. trojans -------------------------------> malware type of attack
+10. phones ----------------------------> physical access type of attack
+11. dictionary -------------------------> brute force type of attack
+12. homes --------------------------------> physical access type of attack
+13. viruses ---------------------------------> malware type of attack
+14. health monitors -----------------------------> physical access type of attack
+15. elevators --------------------------------------> physical access type of attack
+16. airplanes ----------------------------------------> physical access type of attack
+17. ransomware -----------------------------------------> malware type of attack
+18. CCTV ------------------------------------------------> physical access type of attack
+
+- I DID IT 18 CARDS OUT OF 18, CORRECT THEM ALL!!! CONGRATULATIONS MAN!
+
+
+- SECURITY ANALYSTS ARE TASKED WITH ADDRESSING THESE PROBLEMS:
+
+1. WHO -----------------------------------------> ATTACK IDENTITY
+2. WHAT ----------------------------------------> ATTACK TARGET
+3. WHERE ---------------------------------------> ATTACK SOURCE
+4. WHEN ----------------------------------------> ATTACK TIMELINE
+5. WHY -----------------------------------------> ATTACK PURPOSE
+6. HOW -----------------------------------------> ATTACK METHOD
+
+NOTE: IF YOU DO WELL FOR THESE QUESTIONS IN EVERY INCIDENT OR THREAT OR ATTACK THAT HAPPEN, YOU WILL BE ONE OF THE PROFESSIONAL BLUE TEAMS IN THE WORLD OF CYBERSECURITY DEFENSE FIELD

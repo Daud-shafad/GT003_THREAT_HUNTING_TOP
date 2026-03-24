@@ -1,0 +1,29 @@
+A Ryuk attack is a sophisticated, highly targeted form of ransomware that first emerged in 2018. Unlike "spray-and-pray" malware that targets individuals at random, Ryuk is used for "Big Game Hunting"—attacks specifically designed to extort large sums of money from high-value organizations like hospitals, government agencies, and major corporations. 
+Cloudflare
+Cloudflare
+ +2
+Key Characteristics
+Human-Operated: Attackers manually navigate the victim's network after initial entry to identify critical assets and maximize damage before deploying the ransomware.
+"Triple Threat" Delivery: Ryuk is rarely the first infection. It is typically dropped onto a network by other malware like Emotet or TrickBot, which serve as the initial "foot in the door".
+Destructive Recovery Prevention: Ryuk actively attempts to delete Windows Shadow Copies and disable backup services (like VEEAM or Acronim) to make it impossible for victims to restore data without paying.
+Worm-like Variants: Newer versions (spotted in 2021) have "self-worming" capabilities, allowing the ransomware to spread automatically to other computers on a local network. 
+SentinelOne
+SentinelOne
+ +6
+How an Attack Unfolds
+Initial Infiltration: Often starts with a phishing email containing a malicious attachment or exploiting an unprotected Remote Desktop Protocol (RDP) port.
+Reconnaissance & Lateral Movement: Once inside, attackers use tools like Mimikatz to steal admin credentials and move from one computer to another until they control the domain controller.
+Deployment & Encryption: The attackers manually trigger the Ryuk binary across the network. It uses RSA-2048 and AES-256 encryption to lock files and appends the .ryk extension to them.
+Ransom Demand: A text file named RyukReadMe.txt is left in every folder, demanding payment in Bitcoin—often ranging from hundreds of thousands to millions of dollars. 
+Cloudflare
+Cloudflare
+ +4
+Notable Victims
+Healthcare: Universal Health Services (UHS) suffered a $67 million loss in 2020 after an attack locked patient records.
+Media: Tribune Publishing (including the LA Times) had its printing and distribution disrupted in 2018.
+Government: Cities like New Orleans and Riviera Beach, Florida, have been forced to declare states of emergency or pay large ransoms to restore services. 
+Cloudflare
+Cloudflare
+ +2
+Origin
+The attack is attributed to a Russian-based cybercriminal group known as Wizard Spider (and its subgroup Grim Spider). The name "Ryuk" is taken from a character in the popular Japanese manga and anime series Death Note
